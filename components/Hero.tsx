@@ -82,6 +82,15 @@ export default function Hero() {
               <a href="#contact" className="btn-ghost">
                 Start a conversation
               </a>
+              <span className="hidden items-center gap-2 rounded-full border border-accent/20 bg-accent/5 px-3 py-1.5 text-[11px] text-accent/90 sm:inline-flex">
+                <span className="relative flex h-1.5 w-1.5">
+                  <span className="absolute inset-0 animate-ping rounded-full bg-signal opacity-80" />
+                  <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-signal" />
+                </span>
+                <span className="font-mono uppercase tracking-[0.2em]">
+                  Ask my Digital Twin →
+                </span>
+              </span>
               <a
                 href={`mailto:${profile.email}`}
                 className="hidden items-center gap-2 px-2 text-sm text-white/60 hover:text-white sm:inline-flex"

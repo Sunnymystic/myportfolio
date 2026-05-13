@@ -1,5 +1,6 @@
 import Navigation from "@/components/Navigation";
 import ScrollProgress from "@/components/ScrollProgress";
+import DigitalTwin from "@/components/DigitalTwin";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Philosophy from "@/components/Philosophy";
@@ -26,6 +27,7 @@ export default function Home() {
       <Portfolio />
       <Contact />
       <Footer />
+      <DigitalTwin />
     </main>
   );
 }
